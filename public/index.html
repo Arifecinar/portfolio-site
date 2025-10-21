@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arife Çınar - Software Developer</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">Arife Çınar</div>
+        <ul class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Hello .</h1>
+          <h2>I'm Arife</h2>
+          <h3>Computer Engineering Student & Software Developer</h3>
+          <div class="hero-buttons">
+            <button class="btn-primary">See Projects</button>
+            <button class="btn-secondary" id="downloadCvBtn">Download CV</button>
+
+            <!-- CV Modal -->
+            <div id="cvModal" class="cv-modal">
+              <div class="cv-modal-content">
+                <p>Which language do you want to download the CV in?</p>
+                <div class="cv-modal-buttons">
+                  <button id="cvTrBtn">📄 Türkçe</button>
+                  <button id="cvEnBtn">📄 English</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Media Links -->
+          <div class="social-links">
+            <a href="https://github.com/Arifecinar" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/arife-cinar/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:arifecinar226@gmail.com"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="profile-circle">
+            <img src="arife-profile.jpg" alt="Arife Çınar" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills-section">
+    <div class="container skills-container">
+      <span>HTML5</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>React</span>
+      <span>Next.js</span>
+      <span>Node.js</span>
+      <span>TypeScript</span>
+      <span>Tailwind CSS</span>
+      <span>Flutter</span>
+      <span>Git</span>
+      <span>GitHub</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div class="about-services">
+        <div class="service-box"><i class="fas fa-code"></i><span>Website Development</span></div>
+        <div class="service-box"><i class="fas fa-mobile-alt"></i><span>App Development</span></div>
+        <div class="service-box"><i class="fas fa-server"></i><span>Website Hosting</span></div>
+      </div>
+      <div class="about-info">
+        <h2>About me</h2>
+        <p>Hello, I'm Arife — a 4th-year Computer Engineering student at Pamukkale University. I build modern, responsive web and mobile interfaces using React, Next.js, and Flutter. I enhance my full-stack skills through personal and freelance projects, and I’m always eager to grow, collaborate, and contribute to meaningful work. Open to job and internship opportunities.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="experience">
+    <div class="container">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="date">Jul 2025 – Aug 2025</span>
+          <h3>Intern, MSE Technology</h3>
+          <ul>
+            <li>Designed and developed web interfaces using Next.js and Tailwind CSS.</li>
+            <li>Integrated dynamic content modules such as blog and reference management system.</li>
+            <li>Contributed to API development and database connection processes.</li>
+            <li>Created user-friendly page designs based on UI/UX principles.</li>
+          </ul>
+        </div>
+        <div class="timeline-item">
+          <span class="date">Jul 2024 – Aug 2024</span>
+          <h3>Intern, Erikoğlu Technology Automation Consulting Inc.</h3>
+          <ul>
+            <li>Performed data querying tasks on SQL Server.</li>
+            <li>Developed automation projects using Windows Form applications.</li>
+            <li>Worked on data organization and reporting using Excel.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects-container">
+        <div id="projectsGrid" class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card">
+            <img src="assets/project1.jpg" alt="E-commerce App"/>
+            <div class="project-info">
+              <h3>E-commerce App</h3>
+              <div class="project-tech">
+                <span>React</span><span>Node.js</span><span>MongoDB</span>
+              </div>
+              <p>A modern e-commerce web app with cart, checkout, and payment integration.</p>
+              <a class="project-cta" href="https://github.com/Arifecinar/ecommerce" target="_blank">
+                <i class="fas fa-arrow-up-right-from-square"></i> View Project
+              </a>
+            </div>
+          </div>
+          <!-- Project 2 -->
+          <div class="project-card">
+            <img src="assets/project2.jpg" alt="Weather App"/>
+            <div class="project-info">
+              <h3>Weather App</h3>
+              <div class="project-tech">
+                <span>JavaScript</span><span>API</span><span>HTML/CSS</span>
+              </div>
+              <p>Weather forecast app using OpenWeather API with city search feature.</p>
+              <a class="project-cta" href="#" target="_blank">
+                <i class="fas fa-arrow-up-right-from-square"></i> View Project
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="projects-dots" id="projectsDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <p>I'm always open to discussing new opportunities and interesting projects.</p>
+          <div class="contact-item"><i class="fas fa-envelope"></i>
+            <div><label>Email</label><span><a href="mailto:arifecinar226@gmail.com">arifecinar226@gmail.com</a></span></div>
+          </div>
+          <div class="contact-item"><i class="fas fa-phone"></i>
+            <div><label>Phone</label><span><a href="tel:+905342017761">+90 534 201 77 61</a></span></div>
+          </div>
+          <div class="contact-item"><i class="fas fa-map-marker-alt"></i>
+            <div><label>Location</label><span>Antalya, Turkey</span></div>
+          </div>
+        </div>
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
